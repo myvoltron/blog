@@ -1,0 +1,5 @@
+.markdown-preview-view img {
+  display: block !important;
+  float: left !important;
+  margin: 0 auto 1rem auto !important; /* 필요하면 조절 */
+}

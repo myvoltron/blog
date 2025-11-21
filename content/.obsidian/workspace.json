@@ -78,8 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "041cd31f51f0af4c",
@@ -230,6 +229,8 @@
   },
   "active": "f016194e0319dcb3",
   "lastOpenFiles": [
+    "index.md",
+    "redhat 6.2 ssh install.md",
     "images/Red Hat Linux test-2025-11-13-01-23-50.png",
     "images/Red Hat Linux test-2025-11-13-01-18-55.png",
     "images/Red Hat Linux test-2025-11-13-00-53-04.png",
@@ -240,7 +241,6 @@
     "images/Pasted image 20251113003947.png",
     "images/Pasted image 20251113003637.png",
     "images/Pasted image 20251113003323.png",
-    "images/Pasted image 20251113003243.png",
     "images",
     "public/index.html",
     "public/Untitled.html",
@@ -275,7 +275,6 @@
     "Untitled Kanban.md",
     "Untitled.canvas",
     "sejong/3학년2학기/시스템프로그래밍 C함수 정리.md",
-    "sejong/3학년2학기/시스템해킹과보안/eggshell.c.md",
     "sejong/3학년2학기/시스템해킹과보안",
     "Excalidraw",
     "sejong/Untitled.canvas"
